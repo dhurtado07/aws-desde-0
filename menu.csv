@@ -1,0 +1,51 @@
+id,nombre,precio
+1,café solo,4
+2,café cortado,3
+3,café con leche,4
+4,café moca,3
+5,café vainilla,4
+6,café helado,3
+7,café doble,4
+8,café descafeinado,3
+9,café canela,4
+10,café avellana,3
+11,té verde,3
+12,té negro,2
+13,té rojo,3
+14,té menta,2
+15,té limón,3
+16,té jengibre,2
+17,té manzanilla,3
+18,té durazno,2
+19,té chai,3
+20,té frío,2
+21,torta de chocolate,6
+22,torta de zanahoria,5
+23,torta de limón,6
+24,torta de manzana,5
+25,torta de coco,6
+26,torta de nuez,5
+27,torta de queso,6
+28,torta de vainilla,5
+29,torta de banana,6
+30,torta de fresa,5
+31,jugo de naranja,5
+32,jugo de piña,4
+33,jugo de mango,5
+34,jugo de fresa,4
+35,jugo de manzana,5
+36,jugo de mora,4
+37,jugo de papaya,5
+38,jugo de sandía,4
+39,jugo de melón,5
+40,jugo de uva,4
+41,pan de queso,3
+42,pan de ajo,2
+43,pan de maíz,3
+44,pan de yuca,2
+45,pan de centeno,3
+46,pan de avena,2
+47,pan de coco,3
+48,pan de pasas,2
+49,pan de nuez,3
+50,pan de molde,2

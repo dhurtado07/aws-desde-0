@@ -1,0 +1,8 @@
+lunes   Ana    2 cafes      6
+lunes   luis   te           2
+lunes   Marta  torta        5
+martes  ANA    cafe         3
+martes  Pedro  jugo         ?
+martes  anita  cafe y te    5
+jueves  Luis   2 tortas    10
+jueves  Ana M. un cafe      3
